@@ -1,0 +1,5 @@
+# Teste com erros lexicos
+titulo "Minha Pagina";
+imagem "foto.png";
+paragrafo @ "Texto invalido";
+botao "Sem fechar;

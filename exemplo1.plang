@@ -1,0 +1,8 @@
+# Pagina de apresentacao do projeto
+   titulo    "Bem-vindo a PageLang" ;
+
+# Secao principal
+subtitulo   "Tradutor simples para HTML"  ;
+paragrafo "Este codigo foi escrito em PageLang e usa # dentro do texto." ;
+
+   botao    "Comecar" ; # Botao de acao

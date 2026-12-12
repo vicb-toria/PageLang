@@ -1,0 +1,5 @@
+# Sintaticamente valido, mas semanticamente invalido
+titulo "Primeiro Titulo";
+paragrafo "Texto normal da pagina.";
+titulo "Segundo Titulo Proibido";
+botao "Clique";
